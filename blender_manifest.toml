@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+
+id = "tooly_blender"
+version = "0.17.0"
+name = "Tooly for Blender"
+tagline = "Graph Wheel and Quick Tools wheel from Tooly"
+maintainer = "DNYX Studios"
+type = "add-on"
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 DNYX Studios"]
