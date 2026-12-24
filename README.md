@@ -4,7 +4,7 @@ After Effects-style animation tools for Blender: an easing wheel, one-click rigg
 
 Made for motion designers who know After Effects and want Blender to feel familiar.
 
-<!-- TODO before publishing: add a GIF of the wheel here. -->
+![The Tooly wheel: easing curves on one page, Quick Tools on the other](docs/wheel.gif)
 
 ## What you get
 
